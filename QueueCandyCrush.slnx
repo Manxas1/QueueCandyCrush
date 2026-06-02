@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="QueueCandyCrush/QueueCandyCrush.vcxproj" Id="5bf54804-0b32-4c20-91a4-377e5b84575c" />
+</Solution>
